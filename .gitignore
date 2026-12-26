@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+*.local
+
+# Archivos subidos en tiempo de ejecución (conservar CSV demo)
+Uploads/*
+!Uploads/fact_recoleccion.csv
+
+# Power BI (archivos temporales, backups y bloqueos)
+~$*.pbix
+~$*.pbit
+*.pbix.bak
+*.pbit.bak
+*.pbi
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs y temporales
+*.log
+*.tmp
